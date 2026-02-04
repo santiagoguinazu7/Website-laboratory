@@ -1,0 +1,18 @@
+# --- Docker y Base de Datos (MUY IMPORTANTE) ---
+data/
+db_data/
+mysql/
+postgres/
+
+# --- Seguridad (Claves) ---
+# Poné acá el nombre exacto de tu archivo de conexión real
+conexion.php
+.env
+
+# --- Sistema y Editor ---
+.idea/
+.vscode/
+*.log
+.DS_Store
+Thumbs.db
+data/
